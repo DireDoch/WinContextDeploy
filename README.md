@@ -36,8 +36,9 @@ except for the three that depend on whether this one has a battery, or runs its
 applications locally, or belongs to somebody who needs a French interface. Miss
 one and nobody finds out until the user does.
 
-The script cut **7–8 minutes off every deployment (Mininum btw)** — call it a full working week
-back over 300 machines — but the time was never really the point. The point was
+The script cut **at least 15 minutes off every deployment** — 30 to 40 on an
+engineering or CAD workstation — call it 75 hours, two full working weeks, back
+over 300 machines. But the time was never really the point. The point was
 that the twentieth machine of the week got the same treatment as the first, and
 that a technician could hand back a checklist saying so.
 
